@@ -1,0 +1,29 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.out
+
+# Project executables
+/canteen
+/canteen.exe
+
+# Build directories
+/build/
+/bin/
+/obj/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
